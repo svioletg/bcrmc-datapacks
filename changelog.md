@@ -1,6 +1,6 @@
 # Changelog
 
-## [Unreleased]
+## [2026.11.28+26.3]
 
 ### Datapack
 
