@@ -5,6 +5,12 @@
 ### Datapack
 
 - Added predicate `inside_mansion`
+- Added music disc criteria to 1 disc
+  <details>
+  <summary>(Possible spoiler contents)</summary>
+
+  - `mansion`: Enter a Woodland Mansion
+  </details>
 
 ## [2026.11.25+26.3]
 

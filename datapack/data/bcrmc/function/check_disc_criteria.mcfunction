@@ -11,3 +11,4 @@ execute as @a[scores={sb.custom.minecart_one_cm=1000000..}] run advancement gran
 execute as @a[scores={bcrmc.ticks_in_winter=24000..}] run advancement grant @s only bcrmc:music_disc_glowsnow
 execute as @a[scores={sb.custom.horse_one_cm=1000000..}] run advancement grant @s only bcrmc:music_disc_wanted
 execute as @a[scores={bcrmc.ticks_in_autumn=24000..}] run advancement grant @s only bcrmc:music_disc_scltfrst
+execute as @a at @s if predicate bcrmc:inside_mansion run advancement grant @s only bcrmc:music_disc_mansion
