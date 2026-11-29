@@ -1,5 +1,11 @@
 # Changelog
 
+## [Unreleased]
+
+### Datapack
+
+- Added predicate `inside_mansion`
+
 ## [2026.11.25+26.3]
 
 ### Datapack
