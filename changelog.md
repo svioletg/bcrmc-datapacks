@@ -1,5 +1,11 @@
 # Changelog
 
+## [Unreleased]
+
+### Datapack
+
+- Fixed `bcrmc:tick_autumn_biomes_counter` not running in main tick function
+
 ## [2026.11.28+26.3]
 
 ### Datapack
