@@ -5,6 +5,7 @@ import sys
 from argparse import ArgumentParser
 from collections.abc import Callable, Iterable
 from dataclasses import dataclass, fields
+from functools import wraps
 from pathlib import Path
 from typing import Any, Literal, Never, Self, overload
 from warnings import warn
@@ -55,6 +56,16 @@ def arg_validator_filetype(types: Iterable[str]) -> Callable[[str], Path]:
         return fp
 
     return _validate_arg
+
+def nullable[T, U](func: Callable[[T], U] | Callable[[T], U | None]) -> Callable[[T | None], U | None]:
+    @wraps(func)
+    def wrapper(arg: T | None) -> U | None:
+        if arg is None:
+            return None
+
+        return func(arg)
+
+    return wrapper
 
 def get_duration(audio_file: str | Path) -> float:
     return expect(

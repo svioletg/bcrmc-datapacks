@@ -1,5 +1,11 @@
 # Changelog
 
+## [Unreleased]
+
+### Internal
+
+- Added function `nullable()` to `mkdisc.py`
+
 ## [2026.11.30+26.3]
 
 ### Datapack
