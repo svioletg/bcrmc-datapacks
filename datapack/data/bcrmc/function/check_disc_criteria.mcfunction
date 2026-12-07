@@ -12,3 +12,4 @@ execute as @a[scores={bcrmc.ticks_in_winter=24000..}] run advancement grant @s o
 execute as @a[scores={sb.custom.horse_one_cm=1000000..}] run advancement grant @s only bcrmc:music_disc_wanted
 execute as @a[scores={bcrmc.ticks_in_autumn=24000..}] run advancement grant @s only bcrmc:music_disc_scltfrst
 execute as @a at @s if predicate bcrmc:inside_mansion run advancement grant @s only bcrmc:music_disc_mansion
+execute as @a[scores={bcrmc.ticks_frozen=1200..}] run advancement grant @s only bcrmc:music_disc_cirno
