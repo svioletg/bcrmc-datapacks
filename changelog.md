@@ -4,6 +4,12 @@
 
 ### Datapack
 
+- Added a music disc
+  <details>
+  <summary>(Possible spoiler contents)</summary>
+
+  - `cirno`: *Tomboyish Girl in Love*, ZUN
+  </details>
 - Player's `TicksFrozen` NBT tag value is now stored in the objective
   `bcrmc.ticks_frozen`
 
