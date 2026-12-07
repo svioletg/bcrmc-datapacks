@@ -2,6 +2,11 @@
 
 ## [Unreleased]
 
+### Datapack
+
+- Player's `TicksFrozen` NBT tag value is now stored in the objective
+  `bcrmc.ticks_frozen`
+
 ### Internal
 
 - Added function `nullable()` to `mkdisc.py`
