@@ -5,6 +5,10 @@
 ### Internal
 
 - Added function `nullable()` to `mkdisc.py`
+- Added function `audio_path()` to `mkdisc.py`
+- Added function `texture_path()` to `mkdisc.py`
+- `mkdisc.py` options `--audio` and `--texture` are now optional, uses default
+  audio and texture paths if omitted
 
 ## [2026.11.30+26.3]
 

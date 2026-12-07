@@ -132,6 +132,12 @@ def to_ogg(
 
     return dest
 
+def audio_path(resource: str) -> Path:
+    return RPACK_SOUNDS_DIR / (resource + '.ogg')
+
+def texture_path(resource: str) -> Path:
+    return RPACK_TEXTURE_DIR / f'music_disc_{resource}.png'
+
 @dataclass
 class DiscTranslations:
     advancement_title: str
@@ -343,9 +349,9 @@ def main() -> int:
     parser = ArgumentParser()
     parser.add_argument('name', type=str, help='Resource name of this disc')
 
-    parser.add_argument('--audio', type=arg_validator_filetype(AUDIO_FORMATS), required=True,
+    parser.add_argument('--audio', type=nullable(arg_validator_filetype(AUDIO_FORMATS)),
         help='Audio file to use for this disc.')
-    parser.add_argument('--texture', type=arg_validator_filetype(TEXTURE_FORMATS), required=True,
+    parser.add_argument('--texture', type=nullable(arg_validator_filetype(TEXTURE_FORMATS)),
         help='Texture to use for this disc.')
     parser.add_argument('--items', type=arg_type_comma_list, required=True,
         help='Comma-separated list of center items that can be used to craft this disc.')
@@ -359,10 +365,18 @@ def main() -> int:
     args = parser.parse_args()
 
     name: str = args.name
-    audio_src: Path = args.audio
-    texture_src: Path = args.texture
+    audio_src: Path | None = args.audio
+    texture_src: Path | None = args.texture
     recipe_items: list[str] = args.items
     overwrite: bool = args.overwrite
+
+    if audio_src is None:
+        audio_src = audio_path(name)
+        console.print(f'[warn]No audio source given, using default path: {audio_src}[/]')
+
+    if texture_src is None:
+        texture_src = texture_path(name)
+        console.print(f'[warn]No texture source given, using default path: {texture_src}[/]')
 
     console.print('Making disc data...')
 
