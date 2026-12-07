@@ -75,5 +75,8 @@
     "jukebox_song.bcrmc.yesheart": "Yes - Owner of a Lonely Heart",
     "advancements.bcrmc.music_disc_wanted.title": "On a Steel Horse I Ride",
     "advancements.bcrmc.music_disc_wanted.description": "Crafted the \"Wanted Dead or Alive\" music disc (or, travelled 10km by horse)",
-    "jukebox_song.bcrmc.wanted": "Bon Jovi - Wanted Dead or Alive"
+    "jukebox_song.bcrmc.wanted": "Bon Jovi - Wanted Dead or Alive",
+    "advancements.bcrmc.music_disc_cirno.title": "I'll deep-freeze you with some English beef!!",
+    "advancements.bcrmc.music_disc_cirno.description": "Crafted the \"Tomboyish Girl in Love\" music disc",
+    "jukebox_song.bcrmc.cirno": "ZUN - Tomboyish Girl in Love"
 }

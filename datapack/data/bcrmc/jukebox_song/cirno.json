@@ -1,0 +1,10 @@
+{
+    "sound_event": {
+        "sound_id": "bcrmc:music_disc.cirno"
+    },
+    "description": {
+        "translate": "jukebox_song.bcrmc.cirno"
+    },
+    "length_in_seconds": 90.888073,
+    "comparator_output": 15
+}
