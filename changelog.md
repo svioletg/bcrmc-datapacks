@@ -9,6 +9,8 @@
 - Added function `texture_path()` to `mkdisc.py`
 - `mkdisc.py` options `--audio` and `--texture` are now optional, uses default
   audio and texture paths if omitted
+- Added event advancement `event/player_death`
+- Added datapack function `event/player_death.mcfunction`
 
 ## [2026.11.30+26.3]
 
